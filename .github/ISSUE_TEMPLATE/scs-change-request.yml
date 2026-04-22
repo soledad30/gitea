@@ -1,0 +1,46 @@
+name: SCS Change Request
+description: Request a controlled change with traceability and validation.
+title: "[SCS] "
+labels: ["kind/enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to formalize changes under software configuration management.
+  - type: input
+    id: objective
+    attributes:
+      label: Objective
+      description: What problem does this change solve?
+      placeholder: "Example: enforce protected main branch and PR-only merges"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Configuration Scope
+      description: What artifacts are impacted?
+      placeholder: "repos, branch policies, CI workflows, release docs..."
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Proposed Implementation
+      description: Describe the proposed technical approach.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation Plan
+      description: Which checks, tests, or evidence confirm success?
+    validations:
+      required: true
+  - type: textarea
+    id: rollback
+    attributes:
+      label: Rollback Plan
+      description: How to revert safely if the change fails?
+    validations:
+      required: true
